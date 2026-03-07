@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply | Geiren Consultoria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="Geiren Consultoria logo" class="logo-img" />
+        <span class="logo-text">
+          <span class="logo-title">Geiren Consultoria</span>
+          <span class="logo-subtitle" data-i18n="nav.tagline">International Education Consultancy</span>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+          <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+          <a href="destinations.html" class="nav-link" data-i18n="nav.destinations">Study Destinations</a>
+          <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
+          <a href="apply.html" class="nav-link active" data-i18n="nav.apply">Apply</a>
+          <a href="contact.html" class="nav-link nav-cta" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="pt">PT</button>
+        </div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="container narrow" data-animate="fade-up">
+        <p class="eyebrow" data-i18n="apply.hero.eyebrow">Application Form</p>
+        <h1 data-i18n="apply.hero.title">Tell us about your study plans.</h1>
+        <p class="page-hero-subtitle" data-i18n="apply.hero.subtitle">
+          Share your details and preferences. Our advisors will review your information and contact you with tailored options.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-container" data-animate="fade-up">
+        <form id="applyForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fullName" data-i18n="apply.form.fullName.label">Full Name<span>*</span></label>
+              <input type="text" id="fullName" name="fullName" required />
+              <p class="field-error" data-for="fullName"></p>
+            </div>
+            <div class="form-field">
+              <label for="email" data-i18n="apply.form.email.label">Email<span>*</span></label>
+              <input type="email" id="email" name="email" required />
+              <p class="field-error" data-for="email"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone" data-i18n="apply.form.phone.label">Phone Number<span>*</span></label>
+              <input type="tel" id="phone" name="phone" required />
+              <p class="field-error" data-for="phone"></p>
+            </div>
+            <div class="form-field">
+              <label for="countryResidence" data-i18n="apply.form.countryResidence.label">Country of Residence<span>*</span></label>
+              <input type="text" id="countryResidence" name="countryResidence" required />
+              <p class="field-error" data-for="countryResidence"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="desiredCountry" data-i18n="apply.form.desiredCountry.label">Desired Study Country<span>*</span></label>
+              <select id="desiredCountry" name="desiredCountry" required>
+                <option value="" data-i18n="apply.form.desiredCountry.placeholder">Select a country</option>
+                <option value="India" data-i18n="apply.form.desiredCountry.india">India</option>
+                <option value="Portugal" data-i18n="apply.form.desiredCountry.portugal">Portugal</option>
+                <option value="Canada" data-i18n="apply.form.desiredCountry.canada">Canada</option>
+                <option value="Georgia" data-i18n="apply.form.desiredCountry.georgia">Georgia</option>
+                <option value="Brazil" data-i18n="apply.form.desiredCountry.brazil">Brazil</option>
+                <option value="United States" data-i18n="apply.form.desiredCountry.usa">United States</option>
+                <option value="Not sure" data-i18n="apply.form.desiredCountry.unsure">Not sure yet</option>
+              </select>
+              <p class="field-error" data-for="desiredCountry"></p>
+            </div>
+            <div class="form-field">
+              <label for="courseInterest" data-i18n="apply.form.courseInterest.label">Course of Interest<span>*</span></label>
+              <input type="text" id="courseInterest" name="courseInterest" required />
+              <p class="field-error" data-for="courseInterest"></p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message" data-i18n="apply.form.message.label">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us about your academic background and goals."
+              data-i18n="apply.form.message.placeholder"
+              data-i18n-attr="placeholder"
+            ></textarea>
+            <p class="field-error" data-for="message"></p>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn primary-btn" data-i18n="apply.form.submit">Submit Application</button>
+            <p class="form-note" data-i18n="apply.form.note">
+              By submitting this form, you agree to be contacted by Geiren Consultoria regarding study opportunities.
+            </p>
+          </div>
+          <p class="form-success" id="applySuccess" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="assets/images/logo.png" alt="Geiren Consultoria logo" class="logo-img" />
+          <span class="logo-text">
+            <span class="logo-title">Geiren Consultoria</span>
+            <span class="logo-subtitle" data-i18n="nav.tagline">International Education Consultancy</span>
+          </span>
+        </div>
+        <p data-i18n="footer.tagline">Trusted guidance for African students pursuing premium education across the globe.</p>
+      </div>
+      <div class="footer-section">
+        <h4 data-i18n="footer.contactTitle">Contact</h4>
+        <p><span data-i18n="footer.emailLabel">Email:</span> <a href="mailto:geirenconsultorias@gmail.com">geirenconsultorias@gmail.com</a></p>
+        <p><span data-i18n="footer.phoneLabel">Phone:</span> <a href="tel:+244939301543">+244 939301543</a></p>
+        <p><span data-i18n="footer.whatsappLabel">WhatsApp:</span> <a href="https://wa.me/244939301543" target="_blank" rel="noopener" data-i18n="footer.whatsappCta">Chat with us</a></p>
+      </div>
+      <div class="footer-section">
+        <h4 data-i18n="footer.followTitle">Follow</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.instagram.com/geiren_consultoria/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100063801772897" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4 data-i18n="footer.linksTitle">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="destinations.html" data-i18n="nav.destinations">Study Destinations</a></li>
+          <li><a href="apply.html" data-i18n="nav.apply">Apply</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p><span data-i18n="footer.copyright">©</span> <span id="year"></span> Geiren Consultoria. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
